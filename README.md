@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/gyanishdwivedi-1/leetcode_questions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/gyanishdwivedi-1/leetcode_questions/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/gyanishdwivedi-1/leetcode_questions/tree/master/3746-minimum-string-length-after-balanced-removals) |
+| [3894-traffic-signal-color](https://github.com/gyanishdwivedi-1/leetcode_questions/tree/master/3894-traffic-signal-color) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/gyanishdwivedi-1/leetcode_questions/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Dynamic Programming
 |  |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/gyanishdwivedi-1/leetcode_questions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2390-removing-stars-from-a-string](https://github.com/gyanishdwivedi-1/leetcode_questions/tree/master/2390-removing-stars-from-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/gyanishdwivedi-1/leetcode_questions/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3894-traffic-signal-color](https://github.com/gyanishdwivedi-1/leetcode_questions/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
@@ -209,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/gyanishdwivedi-1/leetcode_questions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/gyanishdwivedi-1/leetcode_questions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/gyanishdwivedi-1/leetcode_questions/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/gyanishdwivedi-1/leetcode_questions/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
